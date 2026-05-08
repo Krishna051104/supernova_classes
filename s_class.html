@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supernova Classes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles to match the poster's aesthetic */
+        .bg-supernova {
+            background-color: #7b0d1e; /* Deep red from poster */
+            background-image: radial-gradient(circle, #9d1c30 0%, #5a0412 100%);
+        }
+        .text-gold {
+            color: #fbd38d; /* Gold/Yellow text accent */
+        }
+        /* Custom Font */
+        .font-times {
+            font-family: "Times New Roman", Times, serif;
+        }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-times relative">
+
+    <nav class="bg-supernova text-white shadow-lg fixed w-full z-10 top-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <!-- LOGO -->
+                <div class="flex-shrink-0 flex items-center">
+                    <img src="logo.png" alt="Supernova Classes Logo" class="h-16 bg-white rounded-md p-1 shadow-sm">
+                </div>
+                
+                <div class="hidden md:flex space-x-6 text-sm font-medium">
+                    <a href="#home" class="hover:text-gold transition">Home</a>
+                    <a href="#features" class="hover:text-gold transition">Why Us</a>
+                    <a href="#programs" class="hover:text-gold transition">Programs</a>
+                    <a href="#results" class="hover:text-gold transition">Results</a>
+                    <a href="#enroll" class="hover:text-gold transition">Enroll</a>
+                    <a href="#contact" class="hover:text-gold transition">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="bg-supernova text-white pt-32 pb-16 px-4 text-center">
+        <div class="max-w-4xl mx-auto mt-6">
+            <div class="mb-8 flex justify-center">
+                <img src="logo.png" alt="Supernova Classes Logo" class="w-56 md:w-72 rounded-2xl shadow-2xl bg-white p-2">
+            </div>
+
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-4 text-gold drop-shadow-md">
+                SUPERNOVA CLASSES
+            </h1>
+            <p class="text-2xl md:text-3xl font-semibold mb-2">
+                Focused Today, Successful Tomorrow.
+            </p>
+            <p class="text-lg md:text-xl font-light tracking-widest text-gold uppercase mt-4">
+                Dream • Plan • Achieve
+            </p>
+        </div>
+    </section>
+
+    <!-- "WHY CHOOSE US" SECTION -->
+    <section id="features" class="py-12 bg-gray-900 text-white px-4 border-b-4 border-yellow-500">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+                <div class="p-4 border-b border-gray-700 md:border-b-0 md:border-r border-gray-700">
+                    <h3 class="text-xl font-bold text-gold mb-2 uppercase">Expert Faculty</h3>
+                    <p class="text-sm text-gray-300">Learn from the best and achievers.</p>
+                </div>
+                <div class="p-4 border-b border-gray-700 md:border-b-0 md:border-r border-gray-700">
+                    <h3 class="text-xl font-bold text-gold mb-2 uppercase">Smart Strategies</h3>
+                    <p class="text-sm text-gray-300">Concept clarity with proven methods.</p>
+                </div>
+                <div class="p-4 border-b border-gray-700 md:border-b-0 md:border-r border-gray-700">
+                    <h3 class="text-xl font-bold text-gold mb-2 uppercase">Result Oriented</h3>
+                    <p class="text-sm text-gray-300">Dedicated approach for every goal.</p>
+                </div>
+                <div class="p-4">
+                    <h3 class="text-xl font-bold text-gold mb-2 uppercase">Personalized Care</h3>
+                    <p class="text-sm text-gray-300">Individual attention for overall growth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUOTE SECTION -->
+    <section class="py-12 bg-white px-4 text-center">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 italic leading-snug">
+                "Education is the launchpad for every <span class="text-red-800">supernova</span>."
+            </h2>
+        </div>
+    </section>
+
+    <!-- COLLAGE IMAGE SECTION -->
+    <section class="py-8 bg-gray-100 px-4">
+        <div class="max-w-5xl mx-auto">
+            <img src="collage.jpg" alt="Supernova Classes Highlights" class="w-full rounded-2xl shadow-xl border-4 border-white">
+        </div>
+    </section>
+
+    <section id="programs" class="py-16 bg-white px-4">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 border-b-2 border-red-800 inline-block pb-2">Our Programs</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8">
+                <div class="p-8 bg-gray-50 rounded-xl shadow-md border-t-4 border-red-800 hover:shadow-lg transition">
+                    <h3 class="text-2xl font-bold text-red-800 mb-4">Boards Covered</h3>
+                    <p class="text-xl font-semibold">ICSE, CBSE & WBBSE</p>
+                    <p class="mt-2 text-gray-600">From Class V - X</p>
+                </div>
+                <div class="p-8 bg-gray-50 rounded-xl shadow-md border-t-4 border-yellow-500 hover:shadow-lg transition">
+                    <h3 class="text-2xl font-bold text-yellow-600 mb-4">Specialized Tuition</h3>
+                    <p class="text-xl font-semibold">Private Tuition Available</p>
+                    <p class="mt-2 text-gray-600">Personalized attention for targeted improvement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="results" class="py-16 bg-gray-100 px-4">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-2 border-b-2 border-green-700 inline-block pb-2">2026 Results</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mt-10">
+                <div class="bg-white p-6 rounded-lg shadow border-l-4 border-green-600 hover:-translate-y-1 transition transform">
+                    <h4 class="text-xl font-bold text-gray-800">Ankit</h4>
+                    <p class="text-3xl font-black text-green-700 my-2">95%</p>
+                    <span class="text-xs font-semibold bg-gray-200 px-2 py-1 rounded">ICSE</span>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow border-l-4 border-green-600 hover:-translate-y-1 transition transform">
+                    <h4 class="text-xl font-bold text-gray-800">Hritesh</h4>
+                    <p class="text-3xl font-black text-green-700 my-2">89%</p>
+                    <span class="text-xs font-semibold bg-gray-200 px-2 py-1 rounded">ICSE</span>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow border-l-4 border-green-600 hover:-translate-y-1 transition transform">
+                    <h4 class="text-xl font-bold text-gray-800">Rohan</h4>
+                    <p class="text-3xl font-black text-green-700 my-2">81%</p>
+                    <span class="text-xs font-semibold bg-gray-200 px-2 py-1 rounded">ICSE</span>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow border-l-4 border-green-600 hover:-translate-y-1 transition transform">
+                    <h4 class="text-xl font-bold text-gray-800">Rupam</h4>
+                    <p class="text-3xl font-black text-green-700 my-2">80%</p>
+                    <span class="text-xs font-semibold bg-gray-200 px-2 py-1 rounded">ICSE</span>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow border-l-4 border-green-600 hover:-translate-y-1 transition transform">
+                    <h4 class="text-xl font-bold text-gray-800">Dibbendu</h4>
+                    <p class="text-3xl font-black text-green-700 my-2">78%</p>
+                    <span class="text-xs font-semibold bg-gray-200 px-2 py-1 rounded">ICSE</span>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow border-l-4 border-green-600 hover:-translate-y-1 transition transform">
+                    <h4 class="text-xl font-bold text-gray-800">Prantik</h4>
+                    <p class="text-3xl font-black text-green-700 my-2">76%</p>
+                    <span class="text-xs font-semibold bg-gray-200 px-2 py-1 rounded">ICSE</span>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow border-l-4 border-green-600 hover:-translate-y-1 transition transform">
+                    <h4 class="text-xl font-bold text-gray-800">Piyush</h4>
+                    <p class="text-3xl font-black text-green-700 my-2">75%</p>
+                    <span class="text-xs font-semibold bg-gray-200 px-2 py-1 rounded">ICSE</span>
+                </div>
+                <div class="bg-gray-800 text-white p-6 rounded-lg shadow border-l-4 border-blue-500 hover:-translate-y-1 transition transform">
+                    <h4 class="text-xl font-bold text-gray-100">Samyak</h4>
+                    <p class="text-3xl font-black text-blue-400 my-2">70%</p>
+                    <span class="text-xs font-semibold bg-gray-700 px-2 py-1 rounded">CBSE</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="enroll" class="py-16 bg-white px-4 border-t border-gray-200">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold text-gray-900 mb-2 border-b-2 border-red-800 inline-block pb-2">Student Enrollment</h2>
+            </div>
+            <div class="bg-gray-50 p-8 rounded-2xl shadow-xl border-t-4 border-red-800">
+                <form action="https://formsubmit.co/supernovaclasses2@gmail.com" method="POST" class="space-y-6">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_subject" value="New Student Enrollment - Supernova Classes">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Student's Name *</label>
+                            <input type="text" name="student_name" required class="w-full px-4 py-2 border border-gray-300 rounded-lg font-times">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Phone Number *</label>
+                            <input type="tel" name="phone" required class="w-full px-4 py-2 border border-gray-300 rounded-lg font-times">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Class *</label>
+                            <select name="class" required class="w-full px-4 py-2 border border-gray-300 rounded-lg bg-white font-times">
+                                <option value="">Select Class</option>
+                                <option value="V">Class V</option>
+                                <option value="VI">Class VI</option>
+                                <option value="VII">Class VII</option>
+                                <option value="VIII">Class VIII</option>
+                                <option value="IX">Class IX</option>
+                                <option value="X">Class X</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Board *</label>
+                            <select name="board" required class="w-full px-4 py-2 border border-gray-300 rounded-lg bg-white font-times">
+                                <option value="">Select Board</option>
+                                <option value="ICSE">ICSE</option>
+                                <option value="CBSE">CBSE</option>
+                                <option value="WBBSE">WBBSE</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Preferred Center *</label>
+                        <select name="preferred_center" required class="w-full px-4 py-2 border border-gray-300 rounded-lg bg-white font-times">
+                            <option value="">Select a location</option>
+                            <option value="Dhakuria">Kolkata - Dhakuria</option>
+                            <option value="Maurigram">Howrah - Maurigram</option>
+                            <option value="Andul">Andul</option>
+                            <option value="Kulgachia">Kulgachia</option>
+                        </select>
+                    </div>
+                    <div class="pt-4">
+                        <button type="submit" class="w-full bg-supernova text-white font-bold py-3 px-4 rounded-lg hover:bg-red-900 transition shadow-lg text-lg font-times">Submit Enrollment Request</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="enquiry" class="py-16 bg-gray-100 px-4">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold text-gray-900 mb-2 border-b-2 border-yellow-500 inline-block pb-2">Got a Question?</h2>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200">
+                <form action="https://formsubmit.co/supernovaclasses2@gmail.com" method="POST" class="space-y-6">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_subject" value="New General Enquiry - Supernova Classes">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Full Name *</label>
+                            <input type="text" name="name" required class="w-full px-4 py-2 border border-gray-300 rounded-lg font-times">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Phone Number *</label>
+                            <input type="tel" name="phone" required class="w-full px-4 py-2 border border-gray-300 rounded-lg font-times">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Your Enquiry/Question *</label>
+                        <textarea name="enquiry_message" rows="4" required class="w-full px-4 py-2 border border-gray-300 rounded-lg resize-none font-times"></textarea>
+                    </div>
+                    <div class="pt-2 text-center">
+                        <button type="submit" class="bg-gray-900 text-white font-bold py-3 px-8 rounded-lg hover:bg-gray-800 transition shadow-md text-lg font-times">Send Enquiry</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- UPDATED CONTACT SECTION -->
+    <section id="contact" class="py-16 bg-white px-4">
+        <div class="max-w-5xl mx-auto">
+            <div class="flex flex-col md:flex-row bg-supernova text-white rounded-2xl overflow-hidden shadow-2xl">
+                <div class="p-8 md:w-1/2">
+                    <h3 class="text-2xl font-bold text-gold mb-6">Our Centers</h3>
+                    <ul class="space-y-4 text-lg">
+                        <li>📍 Kolkata - Dhakuria</li>
+                        <li>📍 Howrah - Maurigram</li>
+                        <li>📍 Andul</li>
+                        <li>📍 Kulgachia</li>
+                    </ul>
+                </div>
+                <div class="p-8 md:w-1/2 bg-gray-900 flex flex-col justify-center">
+                    <h3 class="text-2xl font-bold mb-6">Contact Info</h3>
+                    <div class="space-y-4">
+                        <a href="tel:9836394713" class="block text-xl hover:text-gold transition">📞 9836394713 (Primary)</a>
+                        <a href="tel:9382453108" class="block text-xl hover:text-gold transition">📞 9382453108 (Secondary)</a>
+                        <a href="mailto:supernovaclasses2@gmail.com" class="block text-xl hover:text-gold transition mt-4">✉️ supernovaclasses2@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-6 text-center">
+        <p>&copy; 2026 Supernova Classes. All rights reserved.</p>
+    </footer>
+
+    <!-- UPDATED WHATSAPP BUTTON (Using Primary Number) -->
+    <a href="https://wa.me/919836394713?text=Hello%20Supernova%20Classes!%20I%20would%20like%20to%20know%20more%20about%20your%20coaching." 
+       target="_blank" 
+       class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 hover:scale-110 transition transform z-50 flex items-center justify-center group"
+       title="Chat with us on WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.004-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
+        </svg>
+    </a>
+</body>
+</html>
